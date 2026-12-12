@@ -1,0 +1,275 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//whats-happening//EN
+X-WR-CALNAME:What's Happening
+BEGIN:VEVENT
+UID:29@whats-happening
+DTSTART;VALUE=DATE:20261010
+DTEND;VALUE=DATE:20270308
+SUMMARY:Cornelia Parker
+LOCATION:City Gallery Wellington Te Whare Toi\, Wellington
+DESCRIPTION:A conceptual artist whose work is built around a real idea\, and an international survey you won't get closer than Wellington\, with time to plan a trip before it closes on 7 March.\nhttps://www.wellingtonnz.com/visit/events/cornelia-parker
+URL:https://www.wellingtonnz.com/visit/events/cornelia-parker
+END:VEVENT
+BEGIN:VEVENT
+UID:22@whats-happening
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270125
+SUMMARY:Lisa Walker: That Furrows the Brow (artist talk 14 Nov)
+LOCATION:The Suter Art Gallery\, Nelson
+DESCRIPTION:Jewellery used as conceptual art that plays with what a precious object is\, with the artist there to talk on 14 Nov.\nhttps://thesuter.org.nz/whats-on/
+URL:https://thesuter.org.nz/whats-on/
+END:VEVENT
+BEGIN:VEVENT
+UID:28@whats-happening
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20270315
+SUMMARY:Ana Iti: He wāhi pāoro
+LOCATION:The Suter Art Gallery\, Nelson
+DESCRIPTION:Moving-image work with a real idea behind it\, on the doorstep\, and it runs long enough to catch at leisure.\nhttps://thesuter.org.nz/exhibitions
+URL:https://thesuter.org.nz/exhibitions
+END:VEVENT
+BEGIN:VEVENT
+UID:39@whats-happening
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270101
+SUMMARY:Aotearoa Jewellery: Whakakore & Whakahou – Unmapping & Remarking
+LOCATION:Tāwera – Your Art Space\, Nelson
+DESCRIPTION:An idea-led contemporary jewellery show from some of Aotearoa's best makers\, and it ends this month\, so go soon.\nhttps://www.nelsontasman.nz/events/aotearoa-jewellery-whakakore-and-whakahou-unmapping-and-remarking/
+URL:https://www.nelsontasman.nz/events/aotearoa-jewellery-whakakore-and-whakahou-unmapping-and-remarking/
+END:VEVENT
+BEGIN:VEVENT
+UID:45@whats-happening
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270419
+SUMMARY:Pauline Kahurangi Yearbury: Life in forms
+LOCATION:The Suter Art Gallery\, Nelson
+DESCRIPTION:A serious\, historically important Māori artist rarely seen\, with an idea behind the work rather than pretty landscape.\nhttps://thesuter.org.nz/exhibitions/2026/12/19/pauline-kahurangi-yearbury-life-in-forms
+URL:https://thesuter.org.nz/exhibitions/2026/12/19/pauline-kahurangi-yearbury-life-in-forms
+END:VEVENT
+BEGIN:VEVENT
+UID:24@whats-happening
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Twisted Frequency Festival 2027
+LOCATION:Cobb Valley\, Golden Bay
+DESCRIPTION:Experimental and electronic music in a remote valley\, and it may be one of the last editions.\nhttps://www.nelsontasman.nz/events/twisted-frequency-festival-2027/
+URL:https://www.nelsontasman.nz/events/twisted-frequency-festival-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:36@whats-happening
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+SUMMARY:3 Guitarists from the UK & USA
+LOCATION:Nelson Centre of Musical Arts\, Nelson
+DESCRIPTION:Rare international classical guitar in Nelson\, in the strings-and-recital territory you rate highly.\nhttps://www.nelsontasman.nz/events/3-guitarists-from-the-uk-and-usa/
+URL:https://www.nelsontasman.nz/events/3-guitarists-from-the-uk-and-usa/
+END:VEVENT
+BEGIN:VEVENT
+UID:48@whats-happening
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Summer of Soul (2021) – Summer Movies al Fresco
+LOCATION:Fairfield Park\, Nelson
+DESCRIPTION:An Oscar-winning music documentary with extraordinary performances\, outdoors for a gold coin.\nhttps://www.nelsontasman.nz/events/summer-of-soul-2021-117mins-pg/
+URL:https://www.nelsontasman.nz/events/summer-of-soul-2021-117mins-pg/
+END:VEVENT
+BEGIN:VEVENT
+UID:40@whats-happening
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:Voices Across Time
+LOCATION:Nelson Centre of Musical Arts\, Nelson
+DESCRIPTION:A big a cappella choir plus a jazz trio in Chilcott's Jazz Mass is a rare\, musically interesting evening at NCMA.\nhttps://www.nelsontasman.nz/events/voices-across-time/
+URL:https://www.nelsontasman.nz/events/voices-across-time/
+END:VEVENT
+BEGIN:VEVENT
+UID:49@whats-happening
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+SUMMARY:Aotearoa Short Film by Māori directors
+LOCATION:Motueka
+DESCRIPTION:https://www.nelsontasman.nz/events/aotearoa-short-film-by-maori-directors-110-mins-pg/
+URL:https://www.nelsontasman.nz/events/aotearoa-short-film-by-maori-directors-110-mins-pg/
+END:VEVENT
+BEGIN:VEVENT
+UID:42@whats-happening
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+SUMMARY:Adam Summer School Finale Concerts
+LOCATION:Nelson Centre of Musical Arts\, Nelson
+DESCRIPTION:A chance to hear the next generation of NZ chamber players\, coached by the NZ String Quartet\, in an intimate room.\nhttps://www.nelsontasman.nz/events/adam-summer-school-finale-concerts-5/
+URL:https://www.nelsontasman.nz/events/adam-summer-school-finale-concerts-5/
+END:VEVENT
+BEGIN:VEVENT
+UID:2@whats-happening
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Baroque Oboe Concert Tour
+LOCATION:Nelson Christ Church Cathedral\, Nelson
+DESCRIPTION:Visiting European baroque soloists in a cathedral acoustic rarely reach Nelson\, and it is months away so you can plan.\nhttps://www.nelsontasman.nz/events/baroque-oboe-concert-tour/
+URL:https://www.nelsontasman.nz/events/baroque-oboe-concert-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:46@whats-happening
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+SUMMARY:Georgia Gets By – Heavy Meadow with String Quartet
+LOCATION:Nelson Centre of Musical Arts\, Nelson
+DESCRIPTION:A distinctive voice with string-quartet arrangements in the best small room in Nelson.\nhttps://www.nelsontasman.nz/events/georgia-gets-by-heavy-meadow-with-string-quartet-aotearoa-tour/
+URL:https://www.nelsontasman.nz/events/georgia-gets-by-heavy-meadow-with-string-quartet-aotearoa-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:33@whats-happening
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:An Evening with Gillian Welch & David Rawlings
+LOCATION:Michael Fowler Centre\, Wellington
+DESCRIPTION:A rare visit from two of the best craftspeople in folk music\, and about three months' notice for a Wellington or Christchurch trip.\nhttps://www.banishedmusic.com/tours/gillian-welch-david-rawlings
+URL:https://www.banishedmusic.com/tours/gillian-welch-david-rawlings
+END:VEVENT
+BEGIN:VEVENT
+UID:32@whats-happening
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Tasman Asian Night Food Fair 2027 (10th year)
+LOCATION:Washbourn Gardens\, Waimea
+DESCRIPTION:A free evening of food and performance that opens a window on other cultures\, and this is the tenth anniversary edition.\nhttps://www.nelsontasman.nz/events/tasman-asian-night-food-fair-2027/
+URL:https://www.nelsontasman.nz/events/tasman-asian-night-food-fair-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:27@whats-happening
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270227
+SUMMARY:Resurrection – Mahler Symphony No. 2 (NZSO\, Town Hall reopening)
+LOCATION:Te Whare Whakarauika Wellington Town Hall\, Wellington
+DESCRIPTION:A once-in-a-generation Mahler 2 in a freshly reopened hall\, about three and a half months away\, which is enough time to plan a Wellington trip.\nhttps://www.nzso.co.nz/events/resurrection
+URL:https://www.nzso.co.nz/events/resurrection
+END:VEVENT
+BEGIN:VEVENT
+UID:11@whats-happening
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Nelson Fringe Festival
+LOCATION:Tāwera – Your Art Space\, Nelson
+DESCRIPTION:Plenty of inventive small-scale performance in one place\; worth diarising now and picking shows when the programme lands.\nhttps://www.nelsontasman.nz/events/nelson-fringe-festival-3/
+URL:https://www.nelsontasman.nz/events/nelson-fringe-festival-3/
+END:VEVENT
+BEGIN:VEVENT
+UID:44@whats-happening
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+SUMMARY:Beethoven and Mozart (NZSO chamber tour)
+LOCATION:Nelson Centre of Musical Arts\, Nelson
+DESCRIPTION:A top-tier NZSO programme with Grosse Fuge and Mozart's Prague\, in a small Nelson hall rather than a trip away.\nhttps://www.nzso.co.nz/events/beethoven-and-mozart
+URL:https://www.nzso.co.nz/events/beethoven-and-mozart
+END:VEVENT
+BEGIN:VEVENT
+UID:19@whats-happening
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+SUMMARY:Drum Tao
+LOCATION:Theatre Royal\, Nelson
+DESCRIPTION:Rare international percussion theatre reaching Nelson\, in the same spirit as the Machine de Cirque night you loved.\nhttps://www.theatreroyalnelson.co.nz/event/drum-tao/
+URL:https://www.theatreroyalnelson.co.nz/event/drum-tao/
+END:VEVENT
+BEGIN:VEVENT
+UID:12@whats-happening
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Multicultural Festival 2027 (30th anniversary)
+LOCATION:Founders Heritage Park\, Nelson
+DESCRIPTION:A milestone edition of the region's main window onto other cultures' food and music.\nhttps://www.nelsontasman.nz/events/multicultural-festival-2027/
+URL:https://www.nelsontasman.nz/events/multicultural-festival-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:37@whats-happening
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Anthonie Tonnon presents: Cinematographer
+LOCATION:Mussel Inn\, Golden Bay
+DESCRIPTION:An inventive\, idea-driven electronic show with a real argument behind it\, which is the opposite of a pub covers night\, and it is playing a small room near you.\nhttps://www.nelsontasman.nz/events/anthonie-tonnon-presents-cinematographer/
+URL:https://www.nelsontasman.nz/events/anthonie-tonnon-presents-cinematographer/
+END:VEVENT
+BEGIN:VEVENT
+UID:47@whats-happening
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Sika Sound Journey
+LOCATION:Motueka Memorial Hall\, Motueka
+DESCRIPTION:Unusual immersive sound with taonga pūoro and analogue synths\, close to home.\nhttps://www.nelsontasman.nz/events/sika-sound-journey-8/
+URL:https://www.nelsontasman.nz/events/sika-sound-journey-8/
+END:VEVENT
+BEGIN:VEVENT
+UID:34@whats-happening
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+SUMMARY:Beatrice Colombis with Andrew Joyce and Jian Liu
+LOCATION:Nelson Centre of Musical Arts\, Nelson
+DESCRIPTION:A freshly crowned international competition winner in a chamber programme with Ravel and Prokofiev\, in your home town.\nhttps://www.nelsontasman.nz/events/beatrice-colombis-with-andrew-joyce-and-jian-liu/
+URL:https://www.nelsontasman.nz/events/beatrice-colombis-with-andrew-joyce-and-jian-liu/
+END:VEVENT
+BEGIN:VEVENT
+UID:38@whats-happening
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270511
+SUMMARY:Tami Neilson – The Vocal Tour
+LOCATION:Theatre Royal\, Nelson
+DESCRIPTION:A great voice in an intimate theatre\, and the sort of show you would regret missing.\nhttps://www.nelsontasman.nz/events/tami-neilson-the-vocal-tour/
+URL:https://www.nelsontasman.nz/events/tami-neilson-the-vocal-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:41@whats-happening
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:Pitch Black: Celebrating 30 Years of Dub Drenched Electronica
+LOCATION:Theatre Royal\, Nelson
+DESCRIPTION:A genuinely distinctive\, visually rich electronic dub show from a NZ act with three decades behind it\, in the Theatre Royal.\nhttps://www.nelsontasman.nz/events/pitch-black-celebrating-30-years-of-dub-drenched-electronica/
+URL:https://www.nelsontasman.nz/events/pitch-black-celebrating-30-years-of-dub-drenched-electronica/
+END:VEVENT
+BEGIN:VEVENT
+UID:30@whats-happening
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+SUMMARY:Celtic Connections with Carlos Núñez (NZSO)
+LOCATION:Wellington Town Hall\, Wellington
+DESCRIPTION:A genuinely rare visiting folk virtuoso playing with a full orchestra\, and May is far enough away to plan a Wellington trip around it.\nhttps://www.nzso.co.nz/events/celtic-connections
+URL:https://www.nzso.co.nz/events/celtic-connections
+END:VEVENT
+BEGIN:VEVENT
+UID:35@whats-happening
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:STROMA plays Zappa
+LOCATION:Nelson Centre of Musical Arts\, Nelson
+DESCRIPTION:Zappa meets Varèse and Xenakis played by a top new-music ensemble is unusual for Nelson and fits your taste for experimental music.\nhttps://www.nelsontasman.nz/events/stroma-plays-zappa/
+URL:https://www.nelsontasman.nz/events/stroma-plays-zappa/
+END:VEVENT
+BEGIN:VEVENT
+UID:15@whats-happening
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Anna Lapwood: Cosmology (NZSO\, with Max Richter)
+LOCATION:Wellington Town Hall\, Wellington
+DESCRIPTION:A rare international organ-and-orchestra event that is worth a trip to Wellington\, with nine months' notice to plan it.\nhttps://www.nzso.co.nz/events/anna-lapwood-cosmology
+URL:https://www.nzso.co.nz/events/anna-lapwood-cosmology
+END:VEVENT
+BEGIN:VEVENT
+UID:43@whats-happening
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270919
+SUMMARY:Kabuliwala
+LOCATION:Theatre Royal\, Nelson
+DESCRIPTION:Inventive\, proper New Zealand theatre from a company with a serious reputation\, and it opens a window on another culture's story.\nhttps://www.theatreroyalnelson.co.nz/event/kabuliwala/
+URL:https://www.theatreroyalnelson.co.nz/event/kabuliwala/
+END:VEVENT
+BEGIN:VEVENT
+UID:16@whats-happening
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20271001
+SUMMARY:Beethoven Piano Concertos 2\, 3 & 4 with Javier Perianes
+LOCATION:Wellington (25 & 26 Sep) / Christchurch (29 & 30 Sep)\, Wellington / Christchurch
+DESCRIPTION:A complete Beethoven concerto cycle from a top international pianist fits your orchestral-and-piano taste\, and Christchurch is the nearer trip.\nhttps://www.nzso.co.nz/events/beethoven-piano-concertos-2-3-and-4
+URL:https://www.nzso.co.nz/events/beethoven-piano-concertos-2-3-and-4
+END:VEVENT
+END:VCALENDAR

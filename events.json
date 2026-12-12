@@ -1,0 +1,879 @@
+{
+  "updated": "2026-12-12",
+  "events": [
+    {
+      "title": "Cornelia Parker",
+      "start": "2026-10-10",
+      "end": "2027-03-07",
+      "place": "Wellington",
+      "url": "https://www.wellingtonnz.com/visit/events/cornelia-parker",
+      "added": "2026-11-12",
+      "interested": false,
+      "closed": false,
+      "when": "10 Oct 2026 – 7 Mar 2027",
+      "where": "City Gallery Wellington Te Whare Toi, Wellington",
+      "why": "A conceptual artist whose work is built around a real idea, and an international survey you won't get closer than Wellington, with time to plan a trip before it closes on 7 March.",
+      "tickets": "",
+      "listen": [],
+      "more": [
+        [
+          "Frith Street Gallery — Cornelia Parker at City Gallery Wellington",
+          "https://www.frithstreetgallery.com/news/306-cornelia-parker-solo-exhibition-city-gallery-wellington-new-zealand/"
+        ],
+        [
+          "WellingtonNZ event listing",
+          "https://www.wellingtonnz.com/visit/events/cornelia-parker"
+        ]
+      ],
+      "page": "events/29.html",
+      "category": "art",
+      "international": true,
+      "trip": true,
+      "wildcard": false
+    },
+    {
+      "title": "Lisa Walker: That Furrows the Brow (artist talk 14 Nov)",
+      "start": "2026-10-31",
+      "end": "2027-01-24",
+      "place": "Nelson",
+      "url": "https://thesuter.org.nz/whats-on/",
+      "added": "2026-11-07",
+      "interested": false,
+      "closed": false,
+      "when": "31 Oct 2026 – 24 Jan 2027",
+      "where": "The Suter Art Gallery, Nelson",
+      "why": "Jewellery used as conceptual art that plays with what a precious object is, with the artist there to talk on 14 Nov.",
+      "tickets": "",
+      "listen": [],
+      "more": [
+        [
+          "Lisa Walker, Wikipedia",
+          "https://en.wikipedia.org/wiki/Lisa_Walker"
+        ],
+        [
+          "Lisa Walker, The National",
+          "https://thenational.co.nz/artists/lisa-walker/"
+        ]
+      ],
+      "page": "events/22.html",
+      "category": "art",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Ana Iti: He wāhi pāoro",
+      "start": "2026-11-21",
+      "end": "2027-03-14",
+      "place": "Nelson",
+      "url": "https://thesuter.org.nz/exhibitions",
+      "added": "2026-11-12",
+      "interested": false,
+      "closed": false,
+      "when": "21 Nov 2026 – 14 Mar 2027",
+      "where": "The Suter Art Gallery, Nelson",
+      "why": "Moving-image work with a real idea behind it, on the doorstep, and it runs long enough to catch at leisure.",
+      "tickets": "Free (koha appreciated)",
+      "listen": [],
+      "more": [
+        [
+          "The Suter – Exhibitions",
+          "https://thesuter.org.nz/exhibitions"
+        ]
+      ],
+      "page": "events/28.html",
+      "category": "art",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Aotearoa Jewellery: Whakakore & Whakahou – Unmapping & Remarking",
+      "start": "2026-12-05",
+      "end": "2026-12-31",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/aotearoa-jewellery-whakakore-and-whakahou-unmapping-and-remarking/",
+      "added": "2026-12-05",
+      "interested": false,
+      "closed": false,
+      "when": "5 Dec – 31 Dec 2026, 10am–5pm (10am–2pm Saturdays)",
+      "where": "Tāwera – Your Art Space, Nelson",
+      "why": "An idea-led contemporary jewellery show from some of Aotearoa's best makers, and it ends this month, so go soon.",
+      "tickets": "",
+      "listen": [],
+      "more": [
+        [
+          "Nelson Tasman listing",
+          "https://www.nelsontasman.nz/events/aotearoa-jewellery-whakakore-and-whakahou-unmapping-and-remarking/"
+        ]
+      ],
+      "page": "events/39.html",
+      "category": "art",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Pauline Kahurangi Yearbury: Life in forms",
+      "start": "2026-12-19",
+      "end": "2027-04-18",
+      "place": "Nelson",
+      "url": "https://thesuter.org.nz/exhibitions/2026/12/19/pauline-kahurangi-yearbury-life-in-forms",
+      "added": "2026-12-11",
+      "interested": false,
+      "closed": false,
+      "when": "19 Dec 2026 – 18 Apr 2027",
+      "where": "The Suter Art Gallery, Nelson",
+      "why": "A serious, historically important Māori artist rarely seen, with an idea behind the work rather than pretty landscape.",
+      "tickets": "",
+      "listen": [],
+      "more": [
+        [
+          "The Suter exhibition page",
+          "https://thesuter.org.nz/exhibitions/2026/12/19/pauline-kahurangi-yearbury-life-in-forms"
+        ]
+      ],
+      "page": "events/45.html",
+      "category": "art",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Twisted Frequency Festival 2027",
+      "start": "2026-12-30",
+      "end": "2026-12-30",
+      "place": "Golden Bay",
+      "url": "https://www.nelsontasman.nz/events/twisted-frequency-festival-2027/",
+      "added": "2026-11-10",
+      "interested": false,
+      "closed": false,
+      "when": "Wed 30 Dec 2026",
+      "where": "Cobb Valley, Golden Bay",
+      "why": "Experimental and electronic music in a remote valley, and it may be one of the last editions.",
+      "tickets": "$500 general admission (R18)",
+      "listen": [],
+      "more": [
+        [
+          "Nelson Tasman event listing",
+          "https://www.nelsontasman.nz/events/twisted-frequency-festival-2027/"
+        ]
+      ],
+      "page": "events/24.html",
+      "category": "music",
+      "international": true,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "3 Guitarists from the UK & USA",
+      "start": "2027-01-12",
+      "end": "2027-01-12",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/3-guitarists-from-the-uk-and-usa/",
+      "added": "2026-12-03",
+      "interested": false,
+      "closed": false,
+      "when": "Tue 12 Jan 2027, 8:00pm",
+      "where": "Nelson Centre of Musical Arts, Nelson",
+      "why": "Rare international classical guitar in Nelson, in the strings-and-recital territory you rate highly.",
+      "tickets": "$49",
+      "listen": [],
+      "more": [
+        [
+          "NCMA Classical Guitar Summer School",
+          "https://ncma.nz/festivals/guitar-festival/"
+        ],
+        [
+          "Lynn McGrath - Eastman faculty page",
+          "https://www.esm.rochester.edu/community/ecms-faculty/mcgrath-lynn/"
+        ]
+      ],
+      "page": "events/36.html",
+      "category": "classical",
+      "international": true,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Summer of Soul (2021) – Summer Movies al Fresco",
+      "start": "2027-01-16",
+      "end": "2027-01-16",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/summer-of-soul-2021-117mins-pg/",
+      "added": "2026-12-11",
+      "interested": false,
+      "closed": false,
+      "when": "Sat 16 Jan 2027, 9:00pm",
+      "where": "Fairfield Park, Nelson",
+      "why": "An Oscar-winning music documentary with extraordinary performances, outdoors for a gold coin.",
+      "tickets": "Suggested $2 donation",
+      "listen": [],
+      "more": [],
+      "page": "events/48.html",
+      "category": "film",
+      "international": true,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Voices Across Time",
+      "start": "2027-01-23",
+      "end": "2027-01-23",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/voices-across-time/",
+      "added": "2026-12-07",
+      "interested": false,
+      "closed": false,
+      "when": "Sat 23 Jan 2027, 7:30pm",
+      "where": "Nelson Centre of Musical Arts, Nelson",
+      "why": "A big a cappella choir plus a jazz trio in Chilcott's Jazz Mass is a rare, musically interesting evening at NCMA.",
+      "tickets": "$42 ($37 seniors), plus fees",
+      "listen": [
+        [
+          "Chilcott: A Little Jazz Mass — Wellensian Consort & Will Todd Trio (Everyone Sang), Presto Classical",
+          "https://www.prestoclassical.co.uk/classical/products/8030006--bob-chilcott-everyone-sang"
+        ]
+      ],
+      "more": [
+        [
+          "NCMA event page",
+          "https://ncma.nz/event/voices-across-time/"
+        ],
+        [
+          "Interview: Bob Chilcott, 20 years of A Little Jazz Mass — Presto",
+          "https://prestomusic.com/sheet-music/articles/6172--interview-bob-chilcott-20-years-of-a-little-jazz-mass"
+        ]
+      ],
+      "page": "events/40.html",
+      "category": "classical",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Aotearoa Short Film by Māori directors",
+      "start": "2027-02-05",
+      "end": "2027-02-05",
+      "place": "Motueka",
+      "url": "https://www.nelsontasman.nz/events/aotearoa-short-film-by-maori-directors-110-mins-pg/",
+      "added": "2026-12-12",
+      "interested": false,
+      "closed": false,
+      "when": "Fri 5 Feb 2027",
+      "where": "Motueka",
+      "why": "",
+      "tickets": "",
+      "listen": [],
+      "more": [],
+      "page": "events/49.html",
+      "category": "other",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Adam Summer School Finale Concerts",
+      "start": "2027-02-14",
+      "end": "2027-02-14",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/adam-summer-school-finale-concerts-5/",
+      "added": "2026-12-08",
+      "interested": false,
+      "closed": false,
+      "when": "Sun 14 Feb 2027, 3:00pm and 7:00pm",
+      "where": "Nelson Centre of Musical Arts, Nelson",
+      "why": "A chance to hear the next generation of NZ chamber players, coached by the NZ String Quartet, in an intimate room.",
+      "tickets": "$30 waged, $25 unwaged, $10 under 18",
+      "listen": [],
+      "more": [
+        [
+          "New Zealand String Quartet",
+          "https://www.nzsq.org.nz"
+        ]
+      ],
+      "page": "events/42.html",
+      "category": "classical",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Baroque Oboe Concert Tour",
+      "start": "2027-02-17",
+      "end": "2027-02-17",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/baroque-oboe-concert-tour/",
+      "added": "2026-10-31",
+      "interested": false,
+      "closed": false,
+      "when": "Wed 17 Feb 2027, 7:00pm",
+      "where": "Nelson Christ Church Cathedral, Nelson",
+      "why": "Visiting European baroque soloists in a cathedral acoustic rarely reach Nelson, and it is months away so you can plan.",
+      "tickets": "$50, $40 SuperGold, $20 students",
+      "listen": [
+        [
+          "Robert de Bree on YouTube",
+          "https://www.youtube.com/results?search_query=Robert+de+Bree+oboe"
+        ],
+        [
+          "Edita Keglerová harpsichord on YouTube",
+          "https://www.youtube.com/results?search_query=Edita+Keglerov%C3%A1+harpsichord"
+        ],
+        [
+          "Bach Oboe Concerto in D minor BWV 1059 on YouTube",
+          "https://www.youtube.com/results?search_query=Bach+oboe+concerto+BWV+1059"
+        ]
+      ],
+      "more": [],
+      "page": "events/2.html",
+      "category": "classical",
+      "international": true,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Georgia Gets By – Heavy Meadow with String Quartet",
+      "start": "2027-02-19",
+      "end": "2027-02-19",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/georgia-gets-by-heavy-meadow-with-string-quartet-aotearoa-tour/",
+      "added": "2026-12-11",
+      "interested": false,
+      "closed": false,
+      "when": "Fri 19 Feb 2027, 7:00pm",
+      "where": "Nelson Centre of Musical Arts, Nelson",
+      "why": "A distinctive voice with string-quartet arrangements in the best small room in Nelson.",
+      "tickets": "$50, tickets on sale 10 Dec 2026 11am",
+      "listen": [
+        [
+          "Gorilla vs Bear on Easier to Run (video)",
+          "https://www.gorillavsbear.net/georgia-gets-by-easier-to-run/"
+        ]
+      ],
+      "more": [
+        [
+          "Gorilla vs Bear on Georgia Gets By",
+          "https://www.gorillavsbear.net/georgia-gets-by-easier-to-run/"
+        ]
+      ],
+      "page": "events/46.html",
+      "category": "music",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "An Evening with Gillian Welch & David Rawlings",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "place": "Wellington",
+      "url": "https://www.banishedmusic.com/tours/gillian-welch-david-rawlings",
+      "added": "2026-11-19",
+      "interested": false,
+      "closed": false,
+      "when": "Sat 20 Feb 2027",
+      "where": "Michael Fowler Centre, Wellington",
+      "why": "A rare visit from two of the best craftspeople in folk music, and about three months' notice for a Wellington or Christchurch trip.",
+      "tickets": "See Ticketmaster NZ",
+      "listen": [],
+      "more": [
+        [
+          "Review of Woodland — The Guardian (via inkl)",
+          "https://www.inkl.com/news/gillian-welch-and-david-rawlings-woodland-review-10-exquisite-songs-of-loss-and-love"
+        ],
+        [
+          "Review of Woodland — NPR",
+          "https://npr.org/2024/09/07/nx-s1-5082308/review-gillian-welch-david-rawlings-woodland"
+        ],
+        [
+          "Review of Woodland — Rolling Stone",
+          "https://www.rollingstone.com/music/music-album-reviews/gillian-welch-and-david-rawlings-woodland-review-1235083602/"
+        ]
+      ],
+      "page": "events/33.html",
+      "category": "music",
+      "international": true,
+      "trip": true,
+      "wildcard": false
+    },
+    {
+      "title": "Tasman Asian Night Food Fair 2027 (10th year)",
+      "start": "2027-02-20",
+      "end": "2027-02-20",
+      "place": "Waimea",
+      "url": "https://www.nelsontasman.nz/events/tasman-asian-night-food-fair-2027/",
+      "added": "2026-11-17",
+      "interested": false,
+      "closed": false,
+      "when": "Sat 20 Feb 2027, 4:00pm–9:00pm",
+      "where": "Washbourn Gardens, Waimea",
+      "why": "A free evening of food and performance that opens a window on other cultures, and this is the tenth anniversary edition.",
+      "tickets": "Gold coin entry",
+      "listen": [],
+      "more": [
+        [
+          "Multicultural Nelson Tasman",
+          "https://multiculturalnt.co.nz"
+        ]
+      ],
+      "page": "events/32.html",
+      "category": "culture",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Resurrection – Mahler Symphony No. 2 (NZSO, Town Hall reopening)",
+      "start": "2027-02-25",
+      "end": "2027-02-26",
+      "place": "Wellington",
+      "url": "https://www.nzso.co.nz/events/resurrection",
+      "added": "2026-11-12",
+      "interested": false,
+      "closed": false,
+      "when": "25 Feb – 26 Feb 2027, 6:30pm",
+      "where": "Te Whare Whakarauika Wellington Town Hall, Wellington",
+      "why": "A once-in-a-generation Mahler 2 in a freshly reopened hall, about three and a half months away, which is enough time to plan a Wellington trip.",
+      "tickets": "",
+      "listen": [],
+      "more": [
+        [
+          "NZSO – Resurrection event page",
+          "https://www.nzso.co.nz/events/resurrection"
+        ],
+        [
+          "Gemma New's 2026-27 season highlights – BroadwayWorld",
+          "https://www.broadwayworld.com/article/Conductor-Gemma-New-Reveals2026-2027-Season-Highlights-20260903"
+        ]
+      ],
+      "page": "events/27.html",
+      "category": "classical",
+      "international": false,
+      "trip": true,
+      "wildcard": false
+    },
+    {
+      "title": "Nelson Fringe Festival",
+      "start": "2027-03-04",
+      "end": "2027-03-04",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/nelson-fringe-festival-3/",
+      "added": "2026-10-31",
+      "interested": false,
+      "closed": false,
+      "when": "Thu 4 Mar 2027",
+      "where": "Tāwera – Your Art Space, Nelson",
+      "why": "Plenty of inventive small-scale performance in one place; worth diarising now and picking shows when the programme lands.",
+      "tickets": "",
+      "listen": [],
+      "more": [],
+      "page": "events/11.html",
+      "category": "theatre",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Beethoven and Mozart (NZSO chamber tour)",
+      "start": "2027-03-11",
+      "end": "2027-03-11",
+      "place": "Nelson",
+      "url": "https://www.nzso.co.nz/events/beethoven-and-mozart",
+      "added": "2026-12-11",
+      "interested": false,
+      "closed": false,
+      "when": "Thu 11 Mar 2027, 7:30pm",
+      "where": "Nelson Centre of Musical Arts, Nelson",
+      "why": "A top-tier NZSO programme with Grosse Fuge and Mozart's Prague, in a small Nelson hall rather than a trip away.",
+      "tickets": "See NZSO box office (member and casual tickets)",
+      "listen": [],
+      "more": [
+        [
+          "NZSO event page",
+          "https://www.nzso.co.nz/events/beethoven-and-mozart"
+        ]
+      ],
+      "page": "events/44.html",
+      "category": "classical",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Drum Tao",
+      "start": "2027-03-19",
+      "end": "2027-03-19",
+      "place": "Nelson",
+      "url": "https://www.theatreroyalnelson.co.nz/event/drum-tao/",
+      "added": "2026-11-05",
+      "interested": false,
+      "closed": false,
+      "when": "Fri 19 Mar 2027, 7:30pm",
+      "where": "Theatre Royal, Nelson",
+      "why": "Rare international percussion theatre reaching Nelson, in the same spirit as the Machine de Cirque night you loved.",
+      "tickets": "$59.90–$89.90, Theatre Royal box office",
+      "listen": [],
+      "more": [
+        [
+          "Drum Tao official site",
+          "https://www.drum-tao.com/tao-brochure"
+        ],
+        [
+          "Drum Tao Australia tour 2026",
+          "https://www.drum-tao.com/australia-tour2026"
+        ]
+      ],
+      "page": "events/19.html",
+      "category": "music",
+      "international": true,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Multicultural Festival 2027 (30th anniversary)",
+      "start": "2027-03-21",
+      "end": "2027-03-21",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/multicultural-festival-2027/",
+      "added": "2026-10-31",
+      "interested": false,
+      "closed": false,
+      "when": "Sun 21 Mar 2027, 11:00am",
+      "where": "Founders Heritage Park, Nelson",
+      "why": "A milestone edition of the region's main window onto other cultures' food and music.",
+      "tickets": "",
+      "listen": [],
+      "more": [],
+      "page": "events/12.html",
+      "category": "culture",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Anthonie Tonnon presents: Cinematographer",
+      "start": "2027-04-14",
+      "end": "2027-04-14",
+      "place": "Golden Bay",
+      "url": "https://www.nelsontasman.nz/events/anthonie-tonnon-presents-cinematographer/",
+      "added": "2026-12-04",
+      "interested": false,
+      "closed": false,
+      "when": "Wed 14 Apr 2027, 7:30pm",
+      "where": "Mussel Inn, Golden Bay",
+      "why": "An inventive, idea-driven electronic show with a real argument behind it, which is the opposite of a pub covers night, and it is playing a small room near you.",
+      "tickets": "$35 general admission, plus fees",
+      "listen": [
+        [
+          "Anthonie Tonnon on Bandcamp",
+          "https://anthonietonnon.bandcamp.com/community"
+        ]
+      ],
+      "more": [
+        [
+          "Flying Nun — Anthonie Tonnon",
+          "https://www.flyingnun.co.nz/collections/anthonie-tonnon-artist-from-new-zealand"
+        ],
+        [
+          "AudioCulture profile",
+          "https://audioculture.co.nz/profile/anthonie-tonnon/discography"
+        ]
+      ],
+      "page": "events/37.html",
+      "category": "music",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Sika Sound Journey",
+      "start": "2027-04-16",
+      "end": "2027-04-16",
+      "place": "Motueka",
+      "url": "https://www.nelsontasman.nz/events/sika-sound-journey-8/",
+      "added": "2026-12-11",
+      "interested": false,
+      "closed": false,
+      "when": "Fri 16 Apr 2027, 7:30pm",
+      "where": "Motueka Memorial Hall, Motueka",
+      "why": "Unusual immersive sound with taonga pūoro and analogue synths, close to home.",
+      "tickets": "$45",
+      "listen": [
+        [
+          "Sika on Bandcamp",
+          "https://sika.bandcamp.com/music"
+        ]
+      ],
+      "more": [
+        [
+          "Sika's website",
+          "http://www.sikamusic.com"
+        ]
+      ],
+      "page": "events/47.html",
+      "category": "music",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Beatrice Colombis with Andrew Joyce and Jian Liu",
+      "start": "2027-04-22",
+      "end": "2027-04-22",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/beatrice-colombis-with-andrew-joyce-and-jian-liu/",
+      "added": "2026-12-01",
+      "interested": false,
+      "closed": false,
+      "when": "Thu 22 Apr 2027, 7:00pm",
+      "where": "Nelson Centre of Musical Arts, Nelson",
+      "why": "A freshly crowned international competition winner in a chamber programme with Ravel and Prokofiev, in your home town.",
+      "tickets": "$49 adult, $45 concession, $15 student; sales open 1 Feb 2027",
+      "listen": [],
+      "more": [
+        [
+          "Competition announcement — Michael Hill International Violin Competition",
+          "https://michaelhillviolincompetition.co.nz/beatrice-colombis-wins-2026-competition/"
+        ],
+        [
+          "Winner report — The Strad",
+          "https://www.thestrad.com/news/winners-announced-for-2026-michael-hill-international-violin-competition/21418.article"
+        ],
+        [
+          "Grand final review — NZ Arts Review",
+          "https://nzartsreview.org/2026/06/12/the-michael-hill-international-violin-competition-grand-finale/"
+        ]
+      ],
+      "page": "events/34.html",
+      "category": "classical",
+      "international": true,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Tami Neilson – The Vocal Tour",
+      "start": "2027-05-09",
+      "end": "2027-05-10",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/tami-neilson-the-vocal-tour/",
+      "added": "2026-12-04",
+      "interested": false,
+      "closed": false,
+      "when": "9 May – 10 May 2027",
+      "where": "Theatre Royal, Nelson",
+      "why": "A great voice in an intimate theatre, and the sort of show you would regret missing.",
+      "tickets": "Not listed; see Eventfinda",
+      "listen": [
+        [
+          "Tami Neilson on Apple Music",
+          "https://music.apple.com/au/artist/tami-neilson/264938841"
+        ]
+      ],
+      "more": [
+        [
+          "Tour info — Plus1",
+          "http://www.plus1.co.nz/tami27"
+        ],
+        [
+          "Profile — AudioCulture",
+          "https://audioculture.co.nz/profile/2905"
+        ]
+      ],
+      "page": "events/38.html",
+      "category": "music",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Pitch Black: Celebrating 30 Years of Dub Drenched Electronica",
+      "start": "2027-05-15",
+      "end": "2027-05-15",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/pitch-black-celebrating-30-years-of-dub-drenched-electronica/",
+      "added": "2026-12-08",
+      "interested": false,
+      "closed": false,
+      "when": "Sat 15 May 2027, 8:00pm",
+      "where": "Theatre Royal, Nelson",
+      "why": "A genuinely distinctive, visually rich electronic dub show from a NZ act with three decades behind it, in the Theatre Royal.",
+      "tickets": "$49.50 plus fees, downstairs GA or upstairs allocated",
+      "listen": [
+        [
+          "Pitch Black on Apple Music (Electronomicon, Third Light and more)",
+          "https://music.apple.com/es/artist/pitch-black/89763321?l=en"
+        ]
+      ],
+      "more": [
+        [
+          "Pitch Black profile — AudioCulture",
+          "https://audioculture.co.nz/profile/1762"
+        ],
+        [
+          "Paddy Free interview — RNZ Musical Chairs",
+          "https://www.rnz.co.nz/national/programmes/musicalchairs/audio/201859547/musical-chairs-paddy-free-of-pitch-black"
+        ]
+      ],
+      "page": "events/41.html",
+      "category": "music",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Celtic Connections with Carlos Núñez (NZSO)",
+      "start": "2027-05-21",
+      "end": "2027-05-21",
+      "place": "Wellington",
+      "url": "https://www.nzso.co.nz/events/celtic-connections",
+      "added": "2026-11-13",
+      "interested": false,
+      "closed": false,
+      "when": "Fri 21 May 2027, 6:30pm",
+      "where": "Wellington Town Hall, Wellington",
+      "why": "A genuinely rare visiting folk virtuoso playing with a full orchestra, and May is far enough away to plan a Wellington trip around it.",
+      "tickets": "NZSO member and casual tickets via nzso.co.nz",
+      "listen": [],
+      "more": [
+        [
+          "Carlos Núñez - official site biography",
+          "https://carlos-nunez.com/en/biography/"
+        ],
+        [
+          "NZSO artist page",
+          "https://www.nzso.co.nz/about-us/artists/carlos-nunez"
+        ]
+      ],
+      "page": "events/30.html",
+      "category": "classical",
+      "international": true,
+      "trip": true,
+      "wildcard": false
+    },
+    {
+      "title": "STROMA plays Zappa",
+      "start": "2027-07-10",
+      "end": "2027-07-10",
+      "place": "Nelson",
+      "url": "https://www.nelsontasman.nz/events/stroma-plays-zappa/",
+      "added": "2026-12-01",
+      "interested": false,
+      "closed": false,
+      "when": "Sat 10 Jul 2027, 7:00pm",
+      "where": "Nelson Centre of Musical Arts, Nelson",
+      "why": "Zappa meets Varèse and Xenakis played by a top new-music ensemble is unusual for Nelson and fits your taste for experimental music.",
+      "tickets": "$69 adult, $65 concession, $15 student; sales open 1 Feb 2027",
+      "listen": [],
+      "more": [
+        [
+          "Stroma — official site",
+          "https://www.stroma.co.nz"
+        ],
+        [
+          "Chamber Music New Zealand",
+          "http://www.cmnz.nz"
+        ]
+      ],
+      "page": "events/35.html",
+      "category": "music",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Anna Lapwood: Cosmology (NZSO, with Max Richter)",
+      "start": "2027-08-12",
+      "end": "2027-08-12",
+      "place": "Wellington",
+      "url": "https://www.nzso.co.nz/events/anna-lapwood-cosmology",
+      "added": "2026-11-04",
+      "interested": false,
+      "closed": false,
+      "when": "Thu 12 Aug 2027, 6:30pm",
+      "where": "Wellington Town Hall, Wellington",
+      "why": "A rare international organ-and-orchestra event that is worth a trip to Wellington, with nine months' notice to plan it.",
+      "tickets": "See NZSO",
+      "listen": [],
+      "more": [
+        [
+          "NZSO — Anna Lapwood: Cosmology",
+          "https://www.nzso.co.nz/events/anna-lapwood-cosmology"
+        ],
+        [
+          "NZSO — Anna Lapwood organ recital",
+          "https://www.nzso.co.nz/events/anna-lapwood-organ-recital"
+        ],
+        [
+          "Review — Limelight (Sydney, Richter with Lapwood)",
+          "https://limelight-arts.com.au/reviews/anna-lapwood-performs-max-richter-sydney-symphony-orchestra/"
+        ],
+        [
+          "Review — A Young(ish) Perspective",
+          "https://ayoungishperspective.co.uk/2025/05/17/review-anna-lapwood/"
+        ]
+      ],
+      "page": "events/15.html",
+      "category": "classical",
+      "international": true,
+      "trip": true,
+      "wildcard": false
+    },
+    {
+      "title": "Kabuliwala",
+      "start": "2027-09-16",
+      "end": "2027-09-18",
+      "place": "Nelson",
+      "url": "https://www.theatreroyalnelson.co.nz/event/kabuliwala/",
+      "added": "2026-12-10",
+      "interested": false,
+      "closed": false,
+      "when": "16 Sep – 18 Sep 2027, 7:00pm",
+      "where": "Theatre Royal, Nelson",
+      "why": "Inventive, proper New Zealand theatre from a company with a serious reputation, and it opens a window on another culture's story.",
+      "tickets": "$31–$62 (early bird from $39.10), Theatre Royal box office",
+      "listen": [],
+      "more": [
+        [
+          "Indian Ink Theatre Company",
+          "https://indianink.co.nz/"
+        ]
+      ],
+      "page": "events/43.html",
+      "category": "theatre",
+      "international": false,
+      "trip": false,
+      "wildcard": false
+    },
+    {
+      "title": "Beethoven Piano Concertos 2, 3 & 4 with Javier Perianes",
+      "start": "2027-09-25",
+      "end": "2027-09-30",
+      "place": "Wellington / Christchurch",
+      "url": "https://www.nzso.co.nz/events/beethoven-piano-concertos-2-3-and-4",
+      "added": "2026-11-04",
+      "interested": false,
+      "closed": false,
+      "when": "25 Sep – 30 Sep 2027, 7:30pm",
+      "where": "Wellington (25 & 26 Sep) / Christchurch (29 & 30 Sep), Wellington / Christchurch",
+      "why": "A complete Beethoven concerto cycle from a top international pianist fits your orchestral-and-piano taste, and Christchurch is the nearer trip.",
+      "tickets": "",
+      "listen": [],
+      "more": [
+        [
+          "NZSO — Concertos 2, 3 & 4",
+          "https://www.nzso.co.nz/events/beethoven-piano-concertos-2-3-and-4"
+        ],
+        [
+          "NZSO — Concertos 1 & 5",
+          "https://www.nzso.co.nz/events/beethoven-piano-concertos-1-and-5"
+        ]
+      ],
+      "page": "events/16.html",
+      "category": "classical",
+      "international": true,
+      "trip": true,
+      "wildcard": false
+    }
+  ]
+}
